@@ -376,6 +376,10 @@
   background: var(--series-3);
 }
 
+.series-4 {
+  background: var(--series-4);
+}
+
 .legend {
   display: flex;
   flex-direction: column;

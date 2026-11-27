@@ -47,7 +47,7 @@ describe('computeKpis', () => {
       unresolved: 0,
       slaRate: null,
       resolvedCount: 0,
-      byType: { champ_manquant: 0, date_incoherente: 0, statut_incoherent: 0 },
+      byType: { champ_manquant: 0, date_incoherente: 0, statut_incoherent: 0, commentaire_incoherent: 0 },
     })
   })
 
@@ -61,7 +61,7 @@ describe('computeKpis', () => {
 
     expect(kpis.total).toBe(4)
     expect(kpis.unresolved).toBe(3)
-    expect(kpis.byType).toEqual({ champ_manquant: 2, date_incoherente: 1, statut_incoherent: 1 })
+    expect(kpis.byType).toEqual({ champ_manquant: 2, date_incoherente: 1, statut_incoherent: 1, commentaire_incoherent: 0 })
   })
 
   it('computes the 48h rate over resolved anomalies only', () => {

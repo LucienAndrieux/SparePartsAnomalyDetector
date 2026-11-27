@@ -1,8 +1,9 @@
-// Chaque type a sa couleur de série (1 = vert marque, 2 = vert foncé, 3 = indigo) : elle suit le type, jamais son rang.
+// Chaque type a sa couleur de série (1 = vert marque, 2 = vert foncé, 3 = indigo, 4 = ambre) : elle suit le type, jamais son rang.
 export const ANOMALY_TYPES = {
   champ_manquant: { label: 'Champ manquant', series: 1 },
   date_incoherente: { label: 'Date incohérente', series: 2 },
   statut_incoherent: { label: 'Statut incohérent', series: 3 },
+  commentaire_incoherent: { label: 'Commentaire incohérent', series: 4 },
 }
 
 export const STATUS_LABELS = {
