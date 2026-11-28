@@ -48,7 +48,7 @@ const VERIFICATION_NOTES = {
   },
   verification_failed: {
     label: 'Vérif. : échouée',
-    title: "La dernière vérification n'a pas pu aboutir (LLM indisponible ou réponse invalide).",
+    title: "La dernière vérification n'a pas pu aboutir (ligne introuvable ou modifiée, règle inconnue ou LLM indisponible).",
   },
 }
 

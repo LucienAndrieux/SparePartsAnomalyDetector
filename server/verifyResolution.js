@@ -1,8 +1,9 @@
 /**
  * Client du webhook n8n « Verify Anomaly Resolution ».
  *
- * n8n relit la ligne dans le Google Sheets, la fait ré-analyser par le LLM, puis écrit
- * lui-même le résultat dans Supabase (resolved, resolved_by, verification_status…) avant de répondre.
+ * n8n relit la ligne dans le Google Sheets et vérifie la règle de l'anomalie (en code, avec en plus
+ * un LLM pour les commentaires), puis écrit lui-même le résultat dans Supabase
+ * (resolved, resolved_by, verification_status…) avant de répondre.
  * Renvoie { confirmed, message } ; lève une erreur si la vérification n'a pas abouti
  * (réseau, timeout, réponse inattendue).
  */
